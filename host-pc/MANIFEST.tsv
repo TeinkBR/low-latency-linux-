@@ -1,0 +1,7 @@
+dest	source_branch	commit	source_path
+2_nic_irq_tuning/host_latency_tune.sh	axku15-onsilicon-round2-jumbo-mb200mhz	3c236db	docs/axku15/ethernet/phase1_bench/build/host_latency_tune.sh
+2_nic_irq_tuning/host_tuning_apply_order.md	axku15-onsilicon-round2-jumbo-mb200mhz	3c236db	docs/axku15/ethernet/phase1_bench/notes/host_tuning_apply_order.md
+2_nic_irq_tuning/latency_opt_research_host.md	axku15-onsilicon-round2-jumbo-mb200mhz	dfdeb56	docs/axku15/ethernet/phase1_bench/notes/latency_opt_research_host.md
+2_nic_irq_tuning/latency_opt_research_round3.md	axku15-onsilicon-round2-jumbo-mb200mhz	214d24a	docs/axku15/ethernet/phase1_bench/notes/latency_opt_research_round3.md
+2_nic_irq_tuning/research_notes_host_softroce.md	axku15-onsilicon-round2-jumbo-mb200mhz	7198c9f	docs/axku15/ethernet/phase1_bench/notes/research_notes_host_softroce.md
+2_nic_irq_tuning/ONE_WAY_LATENCY_TUNING.md	axku15-onsilicon-round2-jumbo-mb200mhz	3c236db	KCU116_ETH_RTL/docs/ONE_WAY_LATENCY_TUNING.md
